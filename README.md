@@ -70,7 +70,7 @@ The verifier backbone is Qwen3-VL-8B-Instruct; the detector is RT-DETR-x (Ultral
 
 ## License
 
-Code: MIT (see `LICENSE`). Labels and example answers (`data/`, `examples/`): CC BY-NC 4.0.
+Code: MIT (see `LICENSE`). Labels and example answers (`data/`, `examples/`): CC BY-NC 4.0 (see `LICENSE-DATA`).
 
 ## Citation
 
