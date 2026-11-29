@@ -1,0 +1,12 @@
+Candidate V1_f000000_243_242_275_257_det (Fig. 'examples', panel d: islet called a vessel, flagged as unconfirmed)
+
+Answer: vessel
+1 Target information: 100 signal pixels (high information); peak +153 gray levels vs the sea below, SNR 306 over the sensor noise, warmer than the water -> enough pixels for the outline to be informative.
+2 Geometry: its base is 6.4 px below the sea horizon -> on the water at about 0.9 km (camera 5 m above the sea); apparent length about 20 m, height about 9.7 m.
+3 Physical plausibility: 20 m fits a small or medium vessel (labelled small/medium vessels: median 20-26 m); height/length 0.48 is within the vessel range (0.4-0.9).
+4 Scene context: the band above the horizon is +24 gray levels warmer than the sky (land or coast strip), so coastal structures and land clutter are competing explanations; no confident detection nearby; it is joined to a warm band or structure extending 247 px beyond the box (+91 gray levels beside it), so it may be a boat on or beside that band or structure (horizon band, quay, breakwater or coast; e.g. moored) or a part of it.
+5 Motion: followed for up to 60 s, it stays fixed relative to the landmarks (0.00 px/s) -> a fixed object (islet, rock, structure) or an anchored or moored vessel.
+6 Alternatives: land: a real alternative: there is warm land or a structure at the horizon here and it does not move; sea: unlikely, because it persists and it is large; sky: unlikely, because it stands on or below the sea horizon; other: cannot be excluded but nothing points to it.
+7 Conclusion: most likely a vessel, because it stands on the sea surface, a length of 20 m is vessel-sized, its proportions are hull-like, it has a clear thermal contrast; against it: a warm land strip behind it makes a coastal structure a likely alternative. Moored or anchored vessels are also fixed: a hot exhaust or a later departure would confirm a vessel.
+8 Basis (vessel decision, from counterfactual removals): target measurements and horizon geometry are decisive; detector confidence points the other way; the context measurements together (geometry, background, relations) are decisive. Uncertainty: moderate.
+Flag: fixed object on or below the sea horizon. It does not move relative to the landmarks, so an islet, rock or structure and an anchored or moored vessel look the same here; in validation the vessel score did not separate them (AUC 0.58 among flagged objects). Treat the call as unconfirmed and check a nautical chart, an EO camera, or a later departure.
