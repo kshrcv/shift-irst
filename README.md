@@ -19,6 +19,7 @@ crops, and an information gate supplies them only for few-pixel targets (`n_sig 
 | `src/paper2/figures/` | Scripts that produce every table number and figure of the paper |
 | `data/yu_irx_candidates.jsonl` | The 912 YU-IRX candidates: box, class label, signal pixels, horizon line, measurements |
 | `examples/` | Full text of the answer shown in the paper's example figure (panel d) |
+| `samples/` | Six sample frames (three from YU-IR1K with vessel boxes and the hand-labelled horizon, three from YU-IRX) |
 
 ## Where to find each part of the method
 
@@ -60,8 +61,10 @@ Counts: 479 vessels, 324 land clutter, 58 other objects, 31 sea clutter, 20 sky 
 ## Images and videos
 
 The infrared images and videos (YU-IR1K, YU-IRX) were recorded at sites that cannot be disclosed for security
-reasons and are not part of this repository. They are available from the author on reasonable request for
-non-commercial research, subject to approval. Video names are anonymised as V1-V7 throughout the code and labels.
+reasons and are not part of this repository. Six open-sea sample frames are provided in `samples/`: the YU-IR1K samples come with their vessel boxes and
+hand-labelled horizon (`samples/yu_ir1k_labels.json`), and the candidates of the YU-IRX samples are in
+`data/yu_irx_candidates.jsonl` (match on `video` and `frame`). The full datasets are available from the author
+on reasonable request for non-commercial research, subject to approval. Video names are anonymised as V1-V7 throughout the code and labels.
 
 ## Requirements
 
@@ -70,7 +73,7 @@ The verifier backbone is Qwen3-VL-8B-Instruct; the detector is RT-DETR-x (Ultral
 
 ## License
 
-Code: MIT (see `LICENSE`). Labels and example answers (`data/`, `examples/`): CC BY-NC 4.0 (see `LICENSE-DATA`).
+Code: MIT (see `LICENSE`). Labels, example answers and sample frames (`data/`, `examples/`, `samples/`): CC BY-NC 4.0 (see `LICENSE-DATA`).
 
 ## Citation
 
